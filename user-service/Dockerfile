@@ -1,5 +1,5 @@
 # Sử dụng base image JRE 17 Alpine gọn nhẹ
-FROM eclipse-temurin:17-jre-alpine
+FROM eclipse-temurin:21-jre-alpine
 
 # Đặt thư mục làm việc mặc định
 WORKDIR /app
